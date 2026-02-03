@@ -1,0 +1,1 @@
+worker: python roster_bot.py
